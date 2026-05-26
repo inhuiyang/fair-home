@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>로그인 — 넥스트파트너</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
+  <link rel="stylesheet" href="dist/index.css">
+</head>
+<body class="font-base bg-neutral-0">
+
+  <!-- ── 헤더 ── -->
+  <header class="np-header">
+    <div class="np-header-inner">
+      <a href="/" class="flex items-center gap-2 shrink-0">
+        <img src="img/symbol.png" width="32" height="32" alt="NextPartner 심볼">
+        <span class="text-2xl font-bold text-neutral-900 tracking-tight">NextPartner</span>
+      </a>
+
+      <!-- 데스크탑 내비게이션 -->
+      <nav class="np-header-nav">
+        <a class="np-nav-link" href="#">서비스 소개</a>
+        <a class="np-nav-link" href="#">AI 기업</a>
+        <a class="np-nav-link" href="#">채용인 목록</a>
+        <a class="np-nav-link" href="#">기업 안내</a>
+      </nav>
+
+      <!-- 데스크탑 액션 -->
+      <div class="np-header-actions">
+        <a class="np-btn np-btn-md np-btn-ghost text-primary-500" href="#">로그인</a>
+        <a class="np-btn np-btn-md np-btn-primary" href="#">무료로 시작하기</a>
+      </div>
+
+      <!-- 모바일 햄버거 -->
+      <button class="np-header-menu-btn" aria-label="메뉴 열기">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+             fill="none" stroke="currentColor" stroke-width="2"
+             stroke-linecap="round" stroke-linejoin="round">
+          <line x1="3" y1="6"  x2="21" y2="6"/>
+          <line x1="3" y1="12" x2="21" y2="12"/>
+          <line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- ── 메인: 좌우 분할 레이아웃 ── -->
+  <main class="flex flex-col lg:flex-row" style="min-height: calc(100vh - 80px);">
+
+    <!-- ── 좌측: 히어로 패널 ── -->
+    <div
+      class="hidden lg:flex flex-1 flex-col justify-between px-16 py-16"
+      style="background: linear-gradient(150deg, #1a3d54 0%, #0a2030 100%);"
+    >
+      <div class="flex flex-col justify-center flex-1">
+
+        <!-- 레이블 -->
+        <span class="text-sm font-bold tracking-[0.18em] uppercase mb-8 block"
+              style="color: rgba(255,255,255,0.45);">
+          SENIOR TALENT MARKETPLACE
+        </span>
+
+        <!-- 메인 헤딩 -->
+        <h1 class="font-bold leading-snug mb-12"
+            style="font-size: 3rem; color: #ffffff;">
+          중장년 인재와<br>기업을 잇는<br>
+          <span class="text-primary-500">채용 AI 플랫폼</span>
+        </h1>
+
+        <!-- 특징 리스트 -->
+        <ul class="flex flex-col gap-5">
+          <li class="flex items-center gap-4">
+            <span class="flex items-center justify-center w-7 h-7 rounded-full shrink-0"
+                  style="background: rgba(255,127,101,0.22);">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24"
+                   fill="none" stroke="#ff7f65" stroke-width="3"
+                   stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+            </span>
+            <span class="text-xl" style="color: rgba(255,255,255,0.88);">구직자·기업 스마트 AI 매칭</span>
+          </li>
+          <li class="flex items-center gap-4">
+            <span class="flex items-center justify-center w-7 h-7 rounded-full shrink-0"
+                  style="background: rgba(255,127,101,0.22);">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24"
+                   fill="none" stroke="#ff7f65" stroke-width="3"
+                   stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+            </span>
+            <span class="text-xl" style="color: rgba(255,255,255,0.88);">전국 채용담당자 한눈에</span>
+          </li>
+          <li class="flex items-center gap-4">
+            <span class="flex items-center justify-center w-7 h-7 rounded-full shrink-0"
+                  style="background: rgba(255,127,101,0.22);">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24"
+                   fill="none" stroke="#ff7f65" stroke-width="3"
+                   stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+            </span>
+            <span class="text-xl" style="color: rgba(255,255,255,0.88);">간편한 이력서 등록 및 관리</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- 좌측 하단 저작권 -->
+      <footer class="text-sm" style="color: rgba(255,255,255,0.32);">
+        <p>© 2024 NextPartner Inc.</p>
+        <div class="flex gap-6 mt-2">
+          <a class="cursor-pointer hover:text-white transition-colors duration-150"
+             style="color: rgba(255,255,255,0.32);">개인정보처리방침</a>
+          <a class="cursor-pointer hover:text-white transition-colors duration-150"
+             style="color: rgba(255,255,255,0.32);">이용약관</a>
+        </div>
+      </footer>
+    </div>
+
+    <!-- ── 우측: 로그인 폼 패널 ── -->
+    <div class="flex-1 bg-neutral-0 flex items-center justify-center px-6 py-12 lg:py-0">
+      <div class="w-full" style="max-width: 460px;">
+
+        <!-- 타이틀 -->
+        <h2 class="font-bold text-neutral-900 mb-2" style="font-size: 2rem; line-height: 1.2;">로그인</h2>
+        <p class="text-lg text-neutral-400 mb-8">이메일 · 비밀번호</p>
+
+        <!-- 세그먼티드 탭: 구직자 / 기업·기관 -->
+        <div class="np-segmented-full mb-8" id="loginTypeTabs">
+          <button class="np-segmented-item active" data-type="job-seeker">구직자</button>
+          <button class="np-segmented-item" data-type="company">기업·기관</button>
+        </div>
+
+        <!-- 로그인 폼 -->
+        <form id="loginForm" novalidate class="flex flex-col gap-5">
+
+          <!-- 이메일 -->
+          <div class="np-textfield-wrap">
+            <label class="np-textfield-label" for="email">이메일</label>
+            <input
+              type="email"
+              id="email"
+              class="np-textfield"
+              placeholder="example@email.com"
+              autocomplete="email"
+            >
+          </div>
+
+          <!-- 비밀번호 -->
+          <div class="np-textfield-wrap">
+            <label class="np-textfield-label" for="password">비밀번호</label>
+            <div class="np-textfield-password-wrap">
+              <input
+                type="password"
+                id="password"
+                class="np-textfield"
+                placeholder="비밀번호를 입력해주세요"
+                autocomplete="current-password"
+              >
+              <button
+                type="button"
+                class="np-textfield-pw-toggle"
+                id="pwToggle"
+                aria-label="비밀번호 표시"
+              >
+                <!-- 눈 아이콘 (open) -->
+                <svg id="iconEyeOpen" xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                     viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                  <circle cx="12" cy="12" r="3"/>
+                </svg>
+                <!-- 눈 아이콘 (closed) — 기본 숨김 -->
+                <svg id="iconEyeClosed" xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                     viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                     class="hidden">
+                  <path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94"/>
+                  <path d="M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19"/>
+                  <path d="m1 1 22 22"/>
+                </svg>
+              </button>
+            </div>
+            <p class="np-textfield-hint" id="pwHint">기존 가입자는 생년월일 6자리 입력도 자동으로 인식됩니다.</p>
+          </div>
+
+          <!-- 로그인 버튼 -->
+          <button type="submit" class="np-btn np-btn-lg np-btn-primary w-full mt-1">
+            로그인
+          </button>
+
+        </form>
+
+        <!-- 보조 링크: 아이디/비밀번호 찾기 -->
+        <div class="flex items-center justify-center gap-5 mt-6">
+          <a class="text-base text-neutral-500 hover:text-neutral-900 cursor-pointer transition-colors duration-150">아이디 찾기</a>
+          <span class="select-none" style="color: #e5e5e5;">|</span>
+          <a class="text-base text-neutral-500 hover:text-neutral-900 cursor-pointer transition-colors duration-150">비밀번호 찾기</a>
+        </div>
+
+        <!-- 회원가입 유도 링크 (탭에 따라 변경) -->
+        <div class="text-center mt-5" id="registerLinkWrap">
+          <span class="text-base text-neutral-500">아직 서비스가 없으신가요? </span>
+          <a class="text-base font-bold text-primary-500 hover:text-primary-400 cursor-pointer transition-colors duration-150">이력서등록 →</a>
+        </div>
+
+      </div>
+    </div>
+
+  </main>
+
+  <!-- ── 스크립트 ── -->
+  <script>
+    // ── 세그먼티드 탭 전환 ──
+    var tabs = document.querySelectorAll('#loginTypeTabs .np-segmented-item');
+    var registerLinkWrap = document.getElementById('registerLinkWrap');
+
+    var registerLinks = {
+      'job-seeker': '<span class="text-base text-neutral-500">아직 서비스가 없으신가요? </span><a class="text-base font-bold text-primary-500 hover:text-primary-400 cursor-pointer transition-colors duration-150">이력서등록 →</a>',
+      'company':    '<span class="text-base text-neutral-500">회원이 아닌가요? </span><a class="text-base font-bold text-primary-500 hover:text-primary-400 cursor-pointer transition-colors duration-150">기업·기관 가입 →</a>',
+    };
+
+    tabs.forEach(function(tab) {
+      tab.addEventListener('click', function() {
+        tabs.forEach(function(t) { t.classList.remove('active'); });
+        tab.classList.add('active');
+        registerLinkWrap.innerHTML = registerLinks[tab.dataset.type];
+      });
+    });
+
+    // ── 비밀번호 표시/숨김 토글 ──
+    var pwToggle      = document.getElementById('pwToggle');
+    var passwordInput = document.getElementById('password');
+    var iconOpen      = document.getElementById('iconEyeOpen');
+    var iconClosed    = document.getElementById('iconEyeClosed');
+
+    pwToggle.addEventListener('click', function() {
+      var isHidden = passwordInput.type === 'password';
+      passwordInput.type = isHidden ? 'text' : 'password';
+      iconOpen.classList.toggle('hidden', isHidden);
+      iconClosed.classList.toggle('hidden', !isHidden);
+      pwToggle.setAttribute('aria-label', isHidden ? '비밀번호 숨기기' : '비밀번호 표시');
+    });
+
+    // ── 폼 유효성 검사 ──
+    document.getElementById('loginForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      var emailInput    = document.getElementById('email');
+      var passwordInput = document.getElementById('password');
+
+      // 기존 에러 초기화
+      [emailInput, passwordInput].forEach(function(input) {
+        input.classList.remove('np-textfield-error');
+        var wrap = input.closest('.np-textfield-wrap') || input.closest('.np-textfield-password-wrap')?.closest('.np-textfield-wrap');
+        if (wrap) {
+          var prev = wrap.querySelector('.np-textfield-hint-error');
+          if (prev) prev.remove();
+        }
+      });
+
+      var valid = true;
+
+      // 이메일 검증
+      var emailWrap = emailInput.closest('.np-textfield-wrap');
+      if (!emailInput.value.trim() || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailInput.value.trim())) {
+        emailInput.classList.add('np-textfield-error');
+        var emailErr = document.createElement('span');
+        emailErr.className = 'np-textfield-hint-error';
+        emailErr.textContent = '올바른 이메일 형식을 입력해주세요';
+        emailWrap.appendChild(emailErr);
+        valid = false;
+      }
+
+      // 비밀번호 검증
+      var pwFieldWrap = passwordInput.closest('.np-textfield-password-wrap').closest('.np-textfield-wrap');
+      if (!passwordInput.value) {
+        passwordInput.classList.add('np-textfield-error');
+        var pwErr = document.createElement('span');
+        pwErr.className = 'np-textfield-hint-error';
+        pwErr.textContent = '비밀번호를 입력해주세요';
+        pwFieldWrap.appendChild(pwErr);
+        valid = false;
+      }
+
+      if (!valid) return;
+
+      // 로그인 처리 (실제 구현 시 서버 API 호출)
+      console.log('로그인 요청:', { email: emailInput.value });
+    });
+  </script>
+
+</body>
+</html>
